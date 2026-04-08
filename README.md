@@ -21,19 +21,24 @@ final project for cisc 121
 
 ## Steps to Run
 
+Follow Hugging Face link below or clone repositor and install gradio using pip 
+
 Input unsorted list
+
 "initialize chamber" which is starting comparing the values from bottom of index moving upwards
+
 Click "continue sort" when user is content with the sorting step that occured
+
 Continue until completely sorted
 
 ## Hugging Face Link
 
-##Local URL
-http://127.0.0.1:7860
+https://huggingface.co/spaces/IsiFerg/Can_A_Whale_Bubble_Sort
+
 
 ## Author & Acknowledgment
 Author: Isi Ferg
-Ai disclaimer: this project used Gemini Canva for workflow
+Ai disclaimer: this project used Gemini Canvis for workflow
 
 -------
 #TEST AND VERIFY
