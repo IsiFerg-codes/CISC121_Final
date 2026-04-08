@@ -35,14 +35,13 @@ clone repositor and install gradio using pip=
 OR
 	
 Follow Hugging Face link below 
+- Input unsorted list
 
-Input unsorted list
+- "initialize chamber" which is starting comparing the values from bottom of index moving upwards
 
-"initialize chamber" which is starting comparing the values from bottom of index moving upwards
+- Click "continue sort" when user is content with the sorting step that occured
 
-Click "continue sort" when user is content with the sorting step that occured
-
-Continue until completely sorted
+- Continue until completely sorted
 
 ## Hugging Face Link
 
