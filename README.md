@@ -50,11 +50,12 @@ https://huggingface.co/spaces/IsiFerg/Can_A_Whale_Bubble_Sort
 
 ## Author & Acknowledgment
 Author: Isi Ferg
-Ai disclaimer: this project used Gemini Canvis for workflow
+Ai disclaimer: this project used Gemini Canvas for workflow
 
 -------
-[ #TEST AND VERIFY
+#TEST AND VERIFY
 input = 15, -5, 8, -2, 4
+
 output = 🫧 ASCENDING BUBBLE CHAMBER 🫧
 
         🔵⬤ (15)   
@@ -65,6 +66,6 @@ output = 🫧 ASCENDING BUBBLE CHAMBER 🫧
 
    ~~~~~~~~~~
 
-[correct] ]
+[correct]
 
 
