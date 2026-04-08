@@ -25,6 +25,7 @@ The input will be the user's unsorted list, processing is done in steps to visua
 
 ## Steps to Run
 clone repositor and install gradio using pip=
+	
 	pip install gradio
 	
 	python -m pip install gradio
@@ -53,7 +54,7 @@ Author: Isi Ferg
 Ai disclaimer: this project used Gemini Canvis for workflow
 
 -------
-#TEST AND VERIFY
+[ #TEST AND VERIFY
 input = 15, -5, 8, -2, 4
 output = 🫧 ASCENDING BUBBLE CHAMBER 🫧
 
@@ -65,6 +66,6 @@ output = 🫧 ASCENDING BUBBLE CHAMBER 🫧
 
    ~~~~~~~~~~
 
-[correct]
+[correct] ]
 
 
